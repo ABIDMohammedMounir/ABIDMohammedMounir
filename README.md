@@ -1,29 +1,29 @@
-# 👋 Hi, I'm Mohammed Mounir ABID
+#  Hi, I'm Mohammed Mounir ABID
 
 ### AI & Big Data Master's Student | Aspiring Data Engineer | Applied AI Enthusiast
 
-📍 Nantes, France 🇫🇷
+Nantes, France 🇫🇷
 
-🎓 Master's student in **Artificial Intelligence & Big Data at Sup De Vinci**.
+ Master's student in **Artificial Intelligence & Big Data at Sup De Vinci**.
 
 I'm passionate about building intelligent systems, transforming data into meaningful insights, and developing scalable solutions using modern technologies.
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🎓 Currently pursuing a Master's degree in AI & Big Data.
-- 📊 Interested in Data Engineering, Business Intelligence and Data Analytics.
-- 🤖 Exploring Generative AI, Large Language Models (LLMs) and AI-powered applications.
-- 💻 Software development experience with Flutter, Node.js and PHP.
-- 🧠 Interested in Machine Learning, Knowledge Graphs and intelligent systems.
-- 🌱 Continuously learning and building practical projects.
+-  Currently pursuing a Master's degree in AI & Big Data.
+-  Interested in Data Engineering, Business Intelligence and Data Analytics.
+-  Exploring Generative AI, Large Language Models (LLMs) and AI-powered applications.
+-  Software development experience with Flutter, Node.js and PHP.
+-  Interested in Machine Learning, Knowledge Graphs and intelligent systems.
+-  Continuously learning and building practical projects.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-### 💻 Programming Languages
+###  Programming Languages
 
 ![Python](https://skillicons.dev/icons?i=python)
 ![C](https://skillicons.dev/icons?i=c)
@@ -31,20 +31,20 @@ I'm passionate about building intelligent systems, transforming data into meanin
 ![PHP](https://skillicons.dev/icons?i=php)
 ![Dart](https://skillicons.dev/icons?i=dart)
 
-### 📊 Data & Business Intelligence
+###  Data & Business Intelligence
 
 ![MySQL](https://skillicons.dev/icons?i=mysql)
 ![PostgreSQL](https://skillicons.dev/icons?i=postgres)
 
 **Also working with:** Power BI, Power Query, DAX and Pandas.
 
-### 🤖 Artificial Intelligence
+###  Artificial Intelligence
 
 ![Python](https://skillicons.dev/icons?i=python)
 
 **Exploring:** Generative AI, Large Language Models, Ollama, RAG and AI agents.
 
-### ⚙️ Development & Tools
+###  Development & Tools
 
 ![Node.js](https://skillicons.dev/icons?i=nodejs)
 ![Flutter](https://skillicons.dev/icons?i=flutter)
@@ -55,7 +55,7 @@ I'm passionate about building intelligent systems, transforming data into meanin
 
 ---
 
-## 🔬 Current Focus
+##  Current Focus
 
 - Developing a Global AI Research Observatory.
 - Improving my Data Engineering and Big Data skills.
@@ -65,7 +65,7 @@ I'm passionate about building intelligent systems, transforming data into meanin
 
 ---
 
-## 💡 Areas of Interest
+##  Areas of Interest
 
 - Applied Artificial Intelligence
 - Data Engineering & Big Data
@@ -77,7 +77,7 @@ I'm passionate about building intelligent systems, transforming data into meanin
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Python for Data Engineering
 - Power BI, Power Query & DAX
@@ -88,13 +88,13 @@ I'm passionate about building intelligent systems, transforming data into meanin
 
 ---
 
-## 🎯 Career Goals
+##  Career Goals
 
 I am interested in internship opportunities in **Applied AI, Data Engineering and Big Data** where I can contribute to real-world projects, learn from experienced engineers and build useful solutions.
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 📍 Nantes, France
 
