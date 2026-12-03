@@ -98,9 +98,9 @@ I am interested in internship opportunities in **Applied AI, Data Engineering an
 
 📍 Nantes, France
 
-💼 **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mohammed-mounir-abid-/)
 
-📧 **Email:** YOUR_EMAIL
+📧 **Email:** Mounirabidadmin@gmail.com
 
 ---
 
